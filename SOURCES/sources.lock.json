@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "gettext-0.26.tar.xz",
+      "gost12": "9f989f0a0d9a980889c6321649d9b9bba79b756b96ce3edf9a4d2a159137120e",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "gettext-0.26.tar.xz",
+      "remote_url": "http://ftp.gnu.org/gnu/gettext/gettext-0.26.tar.xz",
+      "sha256": "d1fb86e260cfe7da6031f94d2e44c0da55903dbae0a2fa0fae78c91ae1b56f00",
+      "size": 10061740,
+      "token": "http://ftp.gnu.org/gnu/gettext/gettext-0.26.tar.xz",
+      "wanted": "gettext-0.26.tar.xz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "gettext",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.26-1",
+    "name": "gettext",
+    "release": "1",
+    "version": "0.26"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "gettext.spec",
+    "gost12": "d9064e7229cea5f8c4888db72bfc51db8497138e57622b9ccf145d4d67cd6c82",
+    "preprocessed_sha256": "9968ea693fffda8d35395de43b292d1a09b98aff79efb4c17fd346bdf34d7328",
+    "sha256": "1ef1e8a7db76c26a40c12d0953cd9d18b273318bdeb61f5d5837504b10501788"
+  }
+}

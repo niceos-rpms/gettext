@@ -1,0 +1,104 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:gettext:gettext:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "Provides": [
+      "emacs-gettext = 0.26-1",
+      "gettext-common-devel = 0.26-1"
+    ],
+    "Requires": [
+      "diffutils",
+      "gettext = 0.26-1",
+      "gettext-libs = 0.26-1",
+      "libgcc",
+      "libstdc++",
+      "xz"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/gettext@0.26-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "9eb1023bf2848f34922c1b95b10050fa395103380c02c5d7ab5e00405deecd50",
+  "metadata_format": 2,
+  "package_dir": "gettext",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/gettext.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "gettext-0.26.tar.xz",
+        "gost12": "9f989f0a0d9a980889c6321649d9b9bba79b756b96ce3edf9a4d2a159137120e",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "gettext-0.26.tar.xz",
+        "remote_url": "http://ftp.gnu.org/gnu/gettext/gettext-0.26.tar.xz",
+        "sha256": "d1fb86e260cfe7da6031f94d2e44c0da55903dbae0a2fa0fae78c91ae1b56f00",
+        "size": 10061740,
+        "token": "http://ftp.gnu.org/gnu/gettext/gettext-0.26.tar.xz",
+        "wanted": "gettext-0.26.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.26-1",
+    "gost12": "d9064e7229cea5f8c4888db72bfc51db8497138e57622b9ccf145d4d67cd6c82",
+    "license": "GPL-3.0-or-later and LGPL-2.0-or-later and GFDL-1.2-or-later",
+    "name_tag": "gettext",
+    "preprocessed_sha256": "9968ea693fffda8d35395de43b292d1a09b98aff79efb4c17fd346bdf34d7328",
+    "release": "1",
+    "sha256": "1ef1e8a7db76c26a40c12d0953cd9d18b273318bdeb61f5d5837504b10501788",
+    "summary": "Tools for internationalization and localization of software",
+    "url": "http://www.gnu.org/software/gettext",
+    "version": "0.26"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "ftp.gnu.org",
+      "www.gnu.org"
+    ]
+  }
+}

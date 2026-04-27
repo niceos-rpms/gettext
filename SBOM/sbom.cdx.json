@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.gnu.org/software/gettext"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later and LGPL-2.0-or-later and GFDL-1.2-or-later"
+          }
+        }
+      ],
+      "name": "gettext",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gettext"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.26-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1ef1e8a7db76c26a40c12d0953cd9d18b273318bdeb61f5d5837504b10501788"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9eb1023bf2848f34922c1b95b10050fa395103380c02c5d7ab5e00405deecd50"
+        }
+      ],
+      "purl": "pkg:rpm/gettext@0.26-1",
+      "type": "library",
+      "version": "0.26-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d1fb86e260cfe7da6031f94d2e44c0da55903dbae0a2fa0fae78c91ae1b56f00"
+        }
+      ],
+      "name": "gettext-0.26.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://ftp.gnu.org/gnu/gettext/gettext-0.26.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "gettext-0.26.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.gnu.org/software/gettext"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later and LGPL-2.0-or-later and GFDL-1.2-or-later"
+          }
+        }
+      ],
+      "name": "gettext",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "gettext"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.26-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1ef1e8a7db76c26a40c12d0953cd9d18b273318bdeb61f5d5837504b10501788"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "9eb1023bf2848f34922c1b95b10050fa395103380c02c5d7ab5e00405deecd50"
+        }
+      ],
+      "purl": "pkg:rpm/gettext@0.26-1",
+      "type": "library",
+      "version": "0.26-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
